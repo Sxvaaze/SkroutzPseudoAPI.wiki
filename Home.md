@@ -15,28 +15,28 @@
 
 `base_data = { `<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "product_name": String #CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "base_price": String #NOT CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "base_price": Float #NOT CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "store_names": None #NOT CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "store_count": String #CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "rating_count": String #CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "store_count": Int #CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "rating_count": Int #CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "rating_score": Float #CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "discussion_count": String #CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "lowest_price": String #NOT CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "max_price": String #NOT CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "discussion_count": Int #CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "lowest_price": Float #NOT CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "max_price": Float #NOT CONSTANT`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "is_on_sale": Bool #CONSTANT`<br>`
 }`
 
 ## The structure without ANY flags (Demo #1 on app.py)
 `res1 = {`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "product_name": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "base_price": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "base_price": Float`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "store_names": None`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "store_count": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "rating_count": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "store_count": Int`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "rating_count": Int`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "rating_score": Float`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "discussion_count": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "lowest_price": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "max_price": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "discussion_count": Int`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "lowest_price": Float`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "max_price": Float`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "is_on_sale": Bool`<br>`
 }`
 
@@ -45,10 +45,10 @@
         "product_name": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "base_price": List of Floats`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "store_names": List of Strings`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "store_count": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "rating_count": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "store_count": Int`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "rating_count": Int`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "rating_score": Float`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
-        "discussion_count": String`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "discussion_count": Int`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "lowest_price": Float`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "max_price": Float`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
         "is_on_sale": Bool`<br>`
