@@ -54,10 +54,43 @@
         "is_on_sale": Bool`<br>`
 }`
 
+## The structure using the data flag. (Example from data whitelist options from res4 in app.py)
+`res4 = {`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "product_name": None`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "base_price": List of Floats`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "store_names": None`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "store_count": Int`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "rating_count": Int`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "rating_score": Float`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "discussion_count": None`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "lowest_price": None`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "max_price": None`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`
+        "is_on_sale": None`<br>`
+}`
+
 ## [2c] (Flags): When making a PseudoAPI Call on your app, you can parameterize your request with Kwargs (app.py Demo #2 and Demo #3)
 ### The flags available in this version are:
 (a): show_all=Bool, **(False by default)**. When True base data data from all stores will be returned, when False base data and data from the first store will be returned<br/><br/>
-(b): limit=Int, **(64 by default)**. If show_all=True then you can use the limit flag to limit how many stores' data can be returned at once. (Will return base data and data for X first stores).
+(b): limit=Int, **(64 by default)**. If show_all=True then you can use the limit flag to limit how many stores' data can be returned at once. (Will return base data and data for X first stores).<br/><br/>
+(c): data=[ ] -> Str. If data is given as a kwarg there are 3 scenarios:<br/><br/>
+(i) data is given as an empty list (data=[ ]), in which case the api will not run, and will return None.<br/>
+(ii) data is given with the 'all' element included (data=['all'], data=['base_price', 'rating_count', 'all']). This is not useful, as the api
+will function the same way as it would if data was never given as an argument. **So it's usage is not advised, as it is bad practice.**<br/>
+(iii) data is given with certain elements (data=['base_price', 'rating_count', 'rating_score']). The API will only scrape for the data requested by the kwarg, **and all other values will be None**. **This greatly increases performance if you're only looking for certain data**.
+
+## The elements allowed by the (iii) method of calling are:
+
+1. 'product_name'
+2. 'base_price'
+3. 'store_names'
+4. 'store_count'
+5. 'rating_count'
+6. 'rating_score'
+7. 'discussion_count'
+8. 'lowest_price'
+9. 'max_price'
+10. 'is_on_sale'
+11. 'all' **Strongly advised against using it. Instead of using the 'all' element, simply call the api with no data=[ ] flag.**
 
 # [3] (Disclaimers): 
 (a) This project was made for future use from anyone who wishes to make an app that requires skroutz.gr product data.<br/><br/>
